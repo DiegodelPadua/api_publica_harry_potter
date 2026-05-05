@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  
+  body {
+    background: radial-gradient(circle at top, #1b1b1b, #070707);
+    color: white;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+    margin: 35px 0 55px;
+    font-size: 30px;
+    font-weight: 400;
+    color: #f5d47a;
+    text-shadow: 0 0 10px rgba(245, 212, 122, 0.35);
+  }
+  
+  .buscar {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4af37;
+    border-radius: 10px;
+    margin-bottom: 35px;
+    font-size: 15px;
+    background-color: #e8e8e8;
+    outline: none;
+  }
+  
+  .buscar:focus {
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.6);
+  }
+  
+  .casa {
+    margin-bottom: 30px;
+  }
+  
+  .casa h2 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: #f5d47a;
+    border-left: 4px solid #d4af37;
+    padding-left: 8px;
+  }
+  
+  .lista-personagens {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  
+  .card {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    min-height: 95px;
+    padding: 8px;
+    border-radius: 12px;
+    color: white;
+    border: 1px solid #d4af37;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  }
+  
+  .card img {
+    width: 62px;
+    height: 82px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #f5d47a;
+    background-color: #aaa;
+  }
+  
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .info h3 {
+    font-size: 15px;
+    font-weight: bold;
+  }
+  
+  .info p {
+    font-size: 14px;
+    opacity: 0.9;
+  }
+  
+  .info button {
+    border: none;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #f5d47a;
+    color: #111;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .info button:hover {
+    transform: scale(1.04);
+  }
+  
+  /* Cores das casas */
+  
+  .gryffindor {
+    background: linear-gradient(135deg, #7f0909, #b22222);
+  }
+  
+  .slytherin {
+    background: linear-gradient(135deg, #0d3b2e, #1a6b4f);
+  }
+  
+  .ravenclaw {
+    background: linear-gradient(135deg, #102a54, #1f5ca8);
+  }
+  
+  .hufflepuff {
+    background: linear-gradient(135deg, #b88900, #e1b12c);
+    color: #111;
+  }
+  
+  .hufflepuff .info button {
+    background-color: #111;
+    color: #f5d47a;
+  }
+  
+  @media (max-width: 600px) {
+    .lista-personagens {
+      grid-template-columns: 1fr;
+    }
+  
+    h1 {
+      font-size: 28px;
+    }
+  }
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  .modal.ativo {
+    display: flex;
+  }
+  
+  .modal-conteudo {
+    width: 100%;
+    max-width: 420px;
+    background: #111;
+    border: 2px solid #d4af37;
+    border-radius: 16px;
+    padding: 20px;
+    color: white;
+    position: relative;
+  }
+  
+  .fechar {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #d4af37;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 9px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .detalhes-img {
+    width: 120px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #d4af37;
+    display: block;
+    margin: 0 auto 15px;
+  }
+  
+  .detalhes h2 {
+    text-align: center;
+    color: #f5d47a;
+    margin-bottom: 15px;
+  }
+  
+  .detalhes p {
+    margin-bottom: 8px;
+    font-size: 15px;
+  }
